@@ -27,6 +27,39 @@
 
   <meta name="color-scheme" content="light dark">
 
+  <style>
+    .hero-app-downloads {
+      margin-top: 24px;
+      max-width: 680px;
+    }
+    .hero-app-heading {
+      margin: 0 0 10px;
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 800;
+    }
+    .hero-app-downloads .hero-actions {
+      margin-top: 0;
+    }
+    .app-download-notice {
+      margin: 10px 0 0 !important;
+      color: #dce8f7 !important;
+      font-size: 0.78rem !important;
+      line-height: 1.5 !important;
+      opacity: .9;
+    }
+    @media (max-width: 600px) {
+      .hero-app-downloads .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .hero-app-downloads .hero-actions .btn {
+        width: 100%;
+        flex-basis: auto;
+      }
+    }
+  </style>
+
   <!-- GOOGLE ANALYTICS 4 - RETRY IN LIBRARY -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-DZWHMGCRSJ"></script>
   <script>
@@ -146,6 +179,40 @@
               Explore Subjects
             </a>
           </div>
+
+          <!-- DEVELOPER APPS DOWNLOAD BUTTONS -->
+          <div class="hero-app-downloads">
+            <h3 class="hero-app-heading"
+                data-en="My Other Useful Apps"
+                data-te="నా ఇతర ఉపయోగకరమైన యాప్‌లు">
+              My Other Useful Apps
+            </h3>
+
+            <div class="hero-actions">
+              <a href="https://drive.google.com/file/d/11UEmDvGWp0gpVE3l8HfotT2LHNtFoBW5/view?usp=drivesdk"
+                 class="btn btn-primary"
+                 target="_blank" rel="noopener noreferrer"
+                 data-en="Download I Find AI"
+                 data-te="I Find AI డౌన్‌లోడ్">
+                Download I Find AI
+              </a>
+
+              <a href="https://drive.google.com/file/d/11x1Kf3m7DPa7rpZzHa7CMjSYabbdtPmX/view?usp=drivesdk"
+                 class="btn btn-secondary"
+                 target="_blank" rel="noopener noreferrer"
+                 data-en="Download EasyTools India"
+                 data-te="EasyTools India డౌన్‌లోడ్">
+                Download EasyTools India
+              </a>
+            </div>
+
+            <p class="app-download-notice"
+               data-en="When downloading the APK, Chrome may display a security warning."
+               data-te="APK డౌన్‌లోడ్ చేస్తున్నప్పుడు Chrome భద్రతా హెచ్చరికను చూపించవచ్చు.">
+              When downloading the APK, Chrome may display a security warning.
+            </p>
+          </div>
+          <!-- END DEVELOPER APPS -->
         </div>
 
         <div class="hero-visual" aria-hidden="true">
