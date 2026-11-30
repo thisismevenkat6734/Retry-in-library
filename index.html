@@ -711,6 +711,41 @@
       </div>
     </section>
 
+    <!-- COMING SOON & STUDENT SUGGESTIONS -->
+    <section class="section community-section" id="coming-soon">
+      <div class="container">
+        <div class="coming-soon-panel">
+          <span class="section-eyebrow" data-en="MORE CONTENT ON THE WAY" data-te="మరింత కంటెంట్ త్వరలో">MORE CONTENT ON THE WAY</span>
+          <h2 data-en="New Subjects & Chapters Coming Soon!" data-te="కొత్త సబ్జెక్టులు మరియు అధ్యాయాలు త్వరలో!">New Subjects & Chapters Coming Soon!</h2>
+          <p data-en="We are working on adding more useful study materials, subjects and chapters. Keep visiting RETRY IN LIBRARY for updates." data-te="మరిన్ని ఉపయోగకరమైన స్టడీ మెటీరియల్, సబ్జెక్టులు మరియు అధ్యాయాలను జోడిస్తున్నాము. కొత్త అప్‌డేట్స్ కోసం RETRY IN LIBRARYని సందర్శిస్తూ ఉండండి.">We are working on adding more useful study materials, subjects and chapters. Keep visiting RETRY IN LIBRARY for updates.</p>
+          <span class="coming-soon-badge" data-en="COMING SOON" data-te="త్వరలో అందుబాటులోకి వస్తాయి">COMING SOON</span>
+        </div>
+
+        <div class="suggestion-panel" id="suggestions">
+          <div class="section-heading">
+            <span class="section-eyebrow" data-en="YOUR IDEAS MATTER" data-te="మీ అభిప్రాయాలు మాకు ముఖ్యం">YOUR IDEAS MATTER</span>
+            <h2 data-en="Suggest Subjects or Chapters" data-te="సబ్జెక్టులు లేదా అధ్యాయాలను సూచించండి">Suggest Subjects or Chapters</h2>
+            <p data-en="Tell us what you would like to study next. Your suggestion will open as an email addressed to our team." data-te="మీరు తర్వాత ఏం చదవాలనుకుంటున్నారో మాకు తెలియజేయండి. మీ సూచన మా బృందానికి పంపడానికి ఇమెయిల్‌గా తెరుచుకుంటుంది.">Tell us what you would like to study next. Your suggestion will open as an email addressed to our team.</p>
+          </div>
+
+          <form id="chapter-suggestion-form" class="suggestion-form">
+            <label for="suggestion-type" data-en="Suggestion type" data-te="సూచన రకం">Suggestion type</label>
+            <select id="suggestion-type" name="type" required>
+              <option value="New Subject" data-en="New Subject" data-te="కొత్త సబ్జెక్ట్">New Subject</option>
+              <option value="New Chapter" data-en="New Chapter" data-te="కొత్త అధ్యాయం">New Chapter</option>
+              <option value="Other Improvement" data-en="Other Improvement" data-te="ఇతర మెరుగుదల">Other Improvement</option>
+            </select>
+
+            <label for="suggestion-message" data-en="Your suggestion" data-te="మీ సూచన">Your suggestion</label>
+            <textarea id="suggestion-message" name="message" rows="4" maxlength="1500" required placeholder="Example: Indian Constitution – Fundamental Duties" data-en-placeholder="Example: Indian Constitution – Fundamental Duties" data-te-placeholder="ఉదా: భారత రాజ్యాంగం – ప్రాథమిక విధులు"></textarea>
+
+            <button type="submit" class="btn btn-primary" data-en="Send Suggestion by Email" data-te="ఇమెయిల్ ద్వారా సూచన పంపండి">Send Suggestion by Email</button>
+            <p class="suggestion-note" data-en="Your email app will open with the suggestion addressed to fixmywork6734@gmail.com. No suggestion is stored on this website." data-te="మీ సూచన fixmywork6734@gmail.com చిరునామాకు పంపడానికి మీ ఇమెయిల్ యాప్ తెరుచుకుంటుంది. ఈ వెబ్‌సైట్‌లో సూచనలు నిల్వ చేయబడవు.">Your email app will open with the suggestion addressed to fixmywork6734@gmail.com. No suggestion is stored on this website.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <!-- ABOUT -->
 
     <section class="section trust-section" id="about">
@@ -906,7 +941,24 @@
     @keyframes welcomePopupIn { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
     @media (max-width: 420px) { .welcome-modal { padding: 10px; } .welcome-modal-card { padding: 25px 17px 18px; border-radius: 16px; } .welcome-modal-benefits li { font-size: .88rem; } }
     @media (prefers-reduced-motion: reduce) { .welcome-modal-card { animation: none; } }
-</style>
+
+    /* COMING SOON AND SUGGESTION FORM */
+    .community-section { padding-top: 34px; }
+    .coming-soon-panel, .suggestion-panel { max-width: 900px; margin: 0 auto 28px; padding: 26px 22px; border: 1px solid rgba(22,59,112,.14); border-radius: 18px; background: var(--card-bg, #fff); box-shadow: 0 8px 26px rgba(20,45,80,.06); }
+    .coming-soon-panel { text-align: center; background: linear-gradient(135deg, #edf5ff, #f8fbff); }
+    .coming-soon-panel h2 { margin: 8px 0; color: #163b70; }
+    .coming-soon-panel p { max-width: 680px; margin: 0 auto 14px; line-height: 1.65; }
+    .coming-soon-badge { display: inline-block; padding: 7px 14px; border-radius: 999px; background: #163b70; color: #fff; font-size: .75rem; font-weight: 800; letter-spacing: .08em; }
+    .suggestion-panel .section-heading { margin-bottom: 18px; }
+    .suggestion-form { max-width: 650px; margin: 0 auto; display: grid; gap: 9px; }
+    .suggestion-form label { font-weight: 700; }
+    .suggestion-form select, .suggestion-form textarea { width: 100%; box-sizing: border-box; padding: 12px 13px; border: 1px solid #cbd5e1; border-radius: 9px; background: #fff; color: #172033; font: inherit; }
+    .suggestion-form textarea { resize: vertical; min-height: 110px; }
+    .suggestion-form button { justify-self: start; margin-top: 5px; }
+    .suggestion-note { margin: 3px 0 0; color: #667085; font-size: .8rem; line-height: 1.5; }
+    @media (max-width: 600px) { .coming-soon-panel, .suggestion-panel { padding: 21px 15px; } .suggestion-form button { width: 100%; } }
+
+  </style>
 
 
 
@@ -936,5 +988,24 @@
       });
     })();
   </script>
+
+  <!-- SUGGESTION EMAIL HANDLER: opens the visitor's email app; no server storage -->
+  <script>
+    (function () {
+      var form = document.getElementById('chapter-suggestion-form');
+      if (!form) return;
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var type = document.getElementById('suggestion-type').value;
+        var message = document.getElementById('suggestion-message').value.trim();
+        if (!message) return;
+        var subject = 'RETRY IN LIBRARY - ' + type + ' Suggestion';
+        var body = 'Suggestion type: ' + type + '\n\nSuggestion: \n' + message + '\n\nSent from RETRY IN LIBRARY website.';
+        var mailto = 'mailto:fixmywork6734@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+        window.location.href = mailto;
+      });
+    })();
+  </script>
+
 </body>
             </html>
