@@ -27,39 +27,6 @@
 
   <meta name="color-scheme" content="light dark">
 
-  <style>
-    .hero-app-downloads {
-      margin-top: 24px;
-      max-width: 680px;
-    }
-    .hero-app-heading {
-      margin: 0 0 10px;
-      color: #ffffff;
-      font-size: 1rem;
-      font-weight: 800;
-    }
-    .hero-app-downloads .hero-actions {
-      margin-top: 0;
-    }
-    .app-download-notice {
-      margin: 10px 0 0 !important;
-      color: #dce8f7 !important;
-      font-size: 0.78rem !important;
-      line-height: 1.5 !important;
-      opacity: .9;
-    }
-    @media (max-width: 600px) {
-      .hero-app-downloads .hero-actions {
-        flex-direction: column;
-        align-items: stretch;
-      }
-      .hero-app-downloads .hero-actions .btn {
-        width: 100%;
-        flex-basis: auto;
-      }
-    }
-  </style>
-
   <!-- GOOGLE ANALYTICS 4 - RETRY IN LIBRARY -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-DZWHMGCRSJ"></script>
   <script>
@@ -73,6 +40,33 @@
 </head>
 
 <body data-language="en">
+
+  <!-- WELCOME POPUP -->
+  <div class="welcome-modal" id="welcome-modal" role="dialog" aria-modal="true" aria-labelledby="welcome-title" aria-describedby="welcome-description" hidden>
+    <div class="welcome-modal-backdrop" data-welcome-close></div>
+    <div class="welcome-modal-card" role="document">
+      <button class="welcome-modal-close" type="button" aria-label="Close welcome message" data-welcome-close>&times;</button>
+      <div class="welcome-modal-icon" aria-hidden="true">📚</div>
+      <p class="welcome-modal-eyebrow">RETRY IN LIBRARY</p>
+      <h2 id="welcome-title">Welcome to RETRY IN LIBRARY!</h2>
+      <p class="welcome-modal-subtitle">మీ విజయ ప్రయాణానికి స్వాగతం!</p>
+      <p class="welcome-modal-intro" id="welcome-description">మీ లక్ష్యం విజయం అయితే, మీ ప్రయత్నానికి మా వేదిక తోడుగా ఉంటుంది!</p>
+      <ul class="welcome-modal-benefits">
+        <li>క్రమబద్ధమైన అధ్యయన సమాచారం</li>
+        <li>Topic-wise MCQs మరియు Practice Tests</li>
+        <li>వివిధ పోటీ పరీక్షలకు స్టడీ మెటీరియల్</li>
+        <li>తెలుగు మరియు ఇంగ్లీష్‌లో అభ్యాసం</li>
+        <li>మీ అభ్యాస ప్రగతిని తెలుసుకునే అవకాశం</li>
+      </ul>
+      <p class="welcome-modal-tagline">Learn Again. Try Again. Succeed.</p>
+      <div class="welcome-modal-disclaimer">
+        <strong>ముఖ్యమైన గమనిక</strong>
+        <p>RETRY IN LIBRARY మీ పరీక్షల తయారీకి సహాయపడే విద్యా వేదిక మాత్రమే. పరీక్షల్లో ఉత్తీర్ణత లేదా ఉద్యోగం లభిస్తుందని మేము హామీ ఇవ్వము. మీ ఫలితాలు మీ అభ్యాసం, ప్రయత్నం, పరీక్షా విధానం మరియు ఇతర పరిస్థితులపై ఆధారపడి ఉంటాయి.</p>
+      </div>
+      <button class="welcome-modal-continue" type="button" data-welcome-close>Start Your Learning Journey</button>
+      <p class="welcome-modal-footer">Learn • Practice • Improve • Succeed</p>
+    </div>
+  </div>
 
   <a class="skip-link" href="#main-content"
      data-en="Skip to main content"
@@ -180,25 +174,24 @@
             </a>
           </div>
 
-          <!-- DEVELOPER APPS DOWNLOAD BUTTONS -->
-          <div class="hero-app-downloads">
-            <h3 class="hero-app-heading"
-                data-en="My Other Useful Apps"
-                data-te="నా ఇతర ఉపయోగకరమైన యాప్‌లు">
+          <div class="hero-app-downloads" aria-label="Developer apps">
+            <p class="hero-app-heading"
+               data-en="My Other Useful Apps"
+               data-te="నా ఇతర ఉపయోగకరమైన యాప్‌లు">
               My Other Useful Apps
-            </h3>
+            </p>
 
             <div class="hero-actions">
-              <a href="https://drive.google.com/file/d/11UEmDvGWp0gpVE3l8HfotT2LHNtFoBW5/view?usp=drivesdk"
-                 class="btn btn-primary"
+              <a class="btn btn-primary"
+                 href="https://drive.google.com/file/d/11UEmDvGWp0gpVE3l8HfotT2LHNtFoBW5/view?usp=drivesdk"
                  target="_blank" rel="noopener noreferrer"
                  data-en="Download I Find AI"
                  data-te="I Find AI డౌన్‌లోడ్">
                 Download I Find AI
               </a>
 
-              <a href="https://drive.google.com/file/d/11x1Kf3m7DPa7rpZzHa7CMjSYabbdtPmX/view?usp=drivesdk"
-                 class="btn btn-secondary"
+              <a class="btn btn-secondary"
+                 href="https://drive.google.com/file/d/11x1Kf3m7DPa7rpZzHa7CMjSYabbdtPmX/view?usp=drivesdk"
                  target="_blank" rel="noopener noreferrer"
                  data-en="Download EasyTools India"
                  data-te="EasyTools India డౌన్‌లోడ్">
@@ -212,7 +205,6 @@
               When downloading the APK, Chrome may display a security warning.
             </p>
           </div>
-          <!-- END DEVELOPER APPS -->
         </div>
 
         <div class="hero-visual" aria-hidden="true">
@@ -889,7 +881,60 @@
         margin-bottom: -4px;
       }
     }
-  </style>
+  
 
+    /* WELCOME POPUP */
+    .welcome-modal[hidden] { display: none !important; }
+    .welcome-modal { position: fixed; inset: 0; z-index: 99999; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box; }
+    .welcome-modal-backdrop { position: absolute; inset: 0; background: rgba(8, 20, 38, .72); backdrop-filter: blur(3px); }
+    .welcome-modal-card { position: relative; z-index: 1; width: min(100%, 470px); max-height: min(88vh, 760px); overflow-y: auto; box-sizing: border-box; padding: 28px 24px 22px; border-radius: 20px; background: #fff; color: #172033; text-align: center; box-shadow: 0 20px 65px rgba(0,0,0,.28); animation: welcomePopupIn .22s ease-out; }
+    .welcome-modal-close { position: absolute; top: 10px; right: 13px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: #eef2f7; color: #26364b; font-size: 27px; line-height: 1; cursor: pointer; }
+    .welcome-modal-icon { font-size: 38px; margin-bottom: 5px; }
+    .welcome-modal-eyebrow { margin: 0 0 7px; color: #24558d; font-size: .72rem; font-weight: 800; letter-spacing: .12em; }
+    .welcome-modal-card h2 { margin: 0; color: #163b70; font-size: clamp(1.25rem, 5vw, 1.65rem); line-height: 1.25; }
+    .welcome-modal-subtitle { margin: 7px 0 15px; color: #52647a; font-weight: 700; }
+    .welcome-modal-intro { margin: 0 0 13px; font-weight: 700; line-height: 1.6; }
+    .welcome-modal-benefits { margin: 0; padding: 0; list-style: none; text-align: left; display: grid; gap: 8px; }
+    .welcome-modal-benefits li { position: relative; padding-left: 25px; line-height: 1.45; font-size: .93rem; }
+    .welcome-modal-benefits li::before { content: '✓'; position: absolute; left: 2px; top: 0; color: #16834b; font-weight: 900; }
+    .welcome-modal-tagline { margin: 17px 0 13px; color: #163b70; font-weight: 800; }
+    .welcome-modal-disclaimer { padding: 12px 13px; border-radius: 12px; background: #f1f5fa; text-align: left; font-size: .82rem; line-height: 1.55; }
+    .welcome-modal-disclaimer strong { display: block; margin-bottom: 4px; color: #163b70; }
+    .welcome-modal-disclaimer p { margin: 0; }
+    .welcome-modal-continue { width: 100%; margin-top: 15px; padding: 13px 16px; border: 0; border-radius: 10px; background: #163b70; color: #fff; font-weight: 800; cursor: pointer; }
+    .welcome-modal-footer { margin: 10px 0 0; color: #758195; font-size: .72rem; }
+    @keyframes welcomePopupIn { from { opacity: 0; transform: translateY(10px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+    @media (max-width: 420px) { .welcome-modal { padding: 10px; } .welcome-modal-card { padding: 25px 17px 18px; border-radius: 16px; } .welcome-modal-benefits li { font-size: .88rem; } }
+    @media (prefers-reduced-motion: reduce) { .welcome-modal-card { animation: none; } }
+</style>
+
+
+
+  <!-- WELCOME POPUP BEHAVIOUR: shown once per browser tab session -->
+  <script>
+    (function () {
+      var modal = document.getElementById('welcome-modal');
+      if (!modal) return;
+      var closeButtons = modal.querySelectorAll('[data-welcome-close]');
+      var firstFocusable = modal.querySelector('.welcome-modal-close');
+      var storageKey = 'retryLibraryWelcomeSeen';
+      var alreadySeen = false;
+      try { alreadySeen = sessionStorage.getItem(storageKey) === 'yes'; } catch (error) {}
+      if (!alreadySeen) {
+        modal.hidden = false;
+        document.body.classList.add('welcome-modal-open');
+        if (firstFocusable) firstFocusable.focus();
+      }
+      function closeWelcome() {
+        modal.hidden = true;
+        document.body.classList.remove('welcome-modal-open');
+        try { sessionStorage.setItem(storageKey, 'yes'); } catch (error) {}
+      }
+      closeButtons.forEach(function (button) { button.addEventListener('click', closeWelcome); });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && !modal.hidden) closeWelcome();
+      });
+    })();
+  </script>
 </body>
             </html>
