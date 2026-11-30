@@ -137,6 +137,18 @@
     </div>
   </header>
 
+  <!-- DESKTOP SITE EXPERIENCE NOTICE: shown on small screens -->
+  <aside class="desktop-mode-notice" id="desktop-mode-notice" aria-label="Desktop site recommendation">
+    <div class="container desktop-mode-notice-inner">
+      <span class="desktop-mode-notice-icon" aria-hidden="true">💻</span>
+      <p data-en="For a better study experience, try opening RETRY IN LIBRARY in Desktop site mode from your browser menu."
+         data-te="మరింత మెరుగైన అధ్యయన అనుభవం కోసం, మీ బ్రౌజర్ మెనూలో Desktop site ఎంపికను ఆన్ చేసి RETRY IN LIBRARYని తెరవండి.">
+        For a better study experience, try opening RETRY IN LIBRARY in Desktop site mode from your browser menu.
+      </p>
+      <button type="button" class="desktop-mode-notice-close" id="desktop-mode-notice-close" aria-label="Dismiss desktop site notice">&times;</button>
+    </div>
+  </aside>
+
   <main id="main-content">
 
     <!-- HERO -->
@@ -918,6 +930,16 @@
     }
   
 
+
+    /* DESKTOP SITE RECOMMENDATION */
+    .desktop-mode-notice { display: none; background: #eaf3ff; color: #173b68; border-bottom: 1px solid #c9dcf4; }
+    .desktop-mode-notice-inner { display: flex; align-items: center; justify-content: center; gap: 10px; padding-top: 9px; padding-bottom: 9px; box-sizing: border-box; }
+    .desktop-mode-notice-icon { flex: 0 0 auto; font-size: 19px; }
+    .desktop-mode-notice p { flex: 1 1 auto; margin: 0; font-size: .84rem; line-height: 1.45; text-align: center; font-weight: 600; }
+    .desktop-mode-notice-close { flex: 0 0 auto; border: 0; background: transparent; color: #173b68; font-size: 23px; line-height: 1; cursor: pointer; padding: 2px 5px; }
+    @media (max-width: 768px) { .desktop-mode-notice { display: block; } }
+    @media (min-width: 769px) { .desktop-mode-notice { display: none !important; } }
+
     /* WELCOME POPUP */
     .welcome-modal[hidden] { display: none !important; }
     .welcome-modal { position: fixed; inset: 0; z-index: 99999; display: flex; align-items: center; justify-content: center; padding: 18px; box-sizing: border-box; }
@@ -961,6 +983,23 @@
   </style>
 
 
+
+
+  <!-- DESKTOP SITE NOTICE DISMISSAL -->
+  <script>
+    (function () {
+      var notice = document.getElementById('desktop-mode-notice');
+      var closeButton = document.getElementById('desktop-mode-notice-close');
+      if (!notice || !closeButton) return;
+      var dismissed = false;
+      try { dismissed = sessionStorage.getItem('retryDesktopModeNoticeDismissed') === 'yes'; } catch (error) {}
+      if (dismissed) notice.hidden = true;
+      closeButton.addEventListener('click', function () {
+        notice.hidden = true;
+        try { sessionStorage.setItem('retryDesktopModeNoticeDismissed', 'yes'); } catch (error) {}
+      });
+    })();
+  </script>
 
   <!-- WELCOME POPUP BEHAVIOUR: shown once per browser tab session -->
   <script>
