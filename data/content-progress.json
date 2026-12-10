@@ -59,5 +59,13 @@
       "bilingualParity": "partial; some existing explanations and teaching sections remain English-heavy",
       "notes": "Retained existing content and 52 existing MCQs. Added five bilingual regional-ecology modules and 12 bilingual applied MCQs with bilingual explanations. Total 64 questions verified. Not complete; requires 436+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
     }
+  },
+  "projectQuality": {
+    "status": "in-progress",
+    "serviceWorkerShell": "responsive stylesheet path repaired; cache version incremented",
+    "pwaIcons": "SVG app icons added and manifest updated",
+    "automatedChecks": "Node.js audit script and GitHub Actions workflow added",
+    "lastChanges": "2026-12-10",
+    "notes": "Deployment readiness improved, but CI run and full site-wide browser testing remain to be verified."
   }
 }
