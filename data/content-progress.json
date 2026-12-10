@@ -33,31 +33,31 @@
   },
   "completionPolicy": "All inventoried chapters are unverified until individually audited. Existing chapter counts are not completion counts.",
   "polityHold": "Do not create Chapter 41 or later until the owner confirms the previously reported issue is resolved and asks to continue.",
-  "nextWork": "Continue upgrading existing chapters in substantive bilingual batches; audit factual claims, MCQ uniqueness and technical behaviour before marking complete.",
+  "nextWork": "Continue substantive bilingual chapter production in batches, then run content, accuracy, uniqueness, accessibility, link, JavaScript and deployment checks; never mark a chapter complete until every release gate passes.",
   "chapterRecords": {
     "telugu/25-telugu-kriyalu-dhatuvulu-kriyabhedalu.html": {
       "status": "in-progress",
       "previousQuizQuestions": 50,
-      "addedBilingualAppliedQuestions": 38,
-      "verifiedQuizQuestionCount": 88,
+      "addedBilingualAppliedQuestions": 58,
+      "verifiedQuizQuestionCount": 108,
       "addedAdvancedBilingualModules": 7,
       "minimumMcqsTarget": 500,
       "minimumPrintedPagesTarget": 200,
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; legacy sections remain Telugu-heavy",
-      "notes": "Retained the 50 legacy questions and 12 previously added bilingual applied questions; added 26 further original bilingual applied questions covering tense/aspect, agreement, voice, negation, modality, causatives, valency, adverbials and sentence parsing. Total 88 question entries. Not complete; requires 412+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
+      "notes": "Retained 50 legacy questions and the existing bilingual applied bank; added 20 further original bilingual applied questions covering transitivity, voice, causatives, person, adverbials, aspect and clause analysis. Total 108 question entries. Not complete; requires 392+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
     },
     "environment/15-andhra-pradesh-and-telangana-environment-ecology-and-conservation.html": {
       "status": "in-progress",
       "previousQuizQuestions": 52,
-      "addedBilingualAppliedQuestions": 22,
-      "verifiedQuizQuestionCount": 74,
+      "addedBilingualAppliedQuestions": 37,
+      "verifiedQuizQuestionCount": 89,
       "addedAdvancedBilingualModules": 9,
       "minimumMcqsTarget": 500,
       "minimumPrintedPagesTarget": 200,
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; some existing explanations and teaching sections remain English-heavy",
-      "notes": "Retained 52 existing MCQs; added 12 earlier and 10 new bilingual applied MCQs, bringing the question bank to 74. Added bilingual modules on EIA, dryland ecology and drought resilience, community-based conservation, and ecological monitoring indicators. Still requires 426+ additional original MCQs, full bilingual parity audit, factual review and fixed-profile print measurement."
+      "notes": "Retained 52 legacy questions and 22 earlier bilingual additions; added 15 further bilingual applied MCQs covering nitrogen fixation, ecological pyramids, wetlands, water quality, conservation, coastal ecology, EPR and environmental flows. Total 89 question entries. Not complete; requires 411+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
     }
   },
   "projectQuality": {
