@@ -14,7 +14,7 @@
 
 const CACHE_PREFIX = "retry-in-library-";
 
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 
@@ -25,7 +25,9 @@ const APP_SHELL = [
   "./assets/css/style.css",
   "./assets/css/responsive.css",
   "./assets/css/reader.css",
-  "./assets/js/app.js"
+  "./assets/js/app.js",
+  "./assets/icons/icon.svg",
+  "./assets/icons/icon-maskable.svg"
 ];
 
 /**
