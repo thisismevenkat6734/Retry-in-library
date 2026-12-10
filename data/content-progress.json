@@ -38,14 +38,14 @@
     "telugu/25-telugu-kriyalu-dhatuvulu-kriyabhedalu.html": {
       "status": "in-progress",
       "previousQuizQuestions": 50,
-      "addedBilingualAppliedQuestions": 12,
-      "verifiedQuizQuestionCount": 62,
+      "addedBilingualAppliedQuestions": 38,
+      "verifiedQuizQuestionCount": 88,
       "addedAdvancedBilingualModules": 7,
       "minimumMcqsTarget": 500,
       "minimumPrintedPagesTarget": 200,
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; legacy sections remain Telugu-heavy",
-      "notes": "Retained all existing content. Added advanced bilingual modules and 12 applied questions with bilingual feedback. Not complete; requires substantial expansion, 438+ additional original MCQs, full bilingual parity and fixed-profile print measurement."
+      "notes": "Retained the 50 legacy questions and 12 previously added bilingual applied questions; added 26 further original bilingual applied questions covering tense/aspect, agreement, voice, negation, modality, causatives, valency, adverbials and sentence parsing. Total 88 question entries. Not complete; requires 412+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
     },
     "environment/15-andhra-pradesh-and-telangana-environment-ecology-and-conservation.html": {
       "status": "in-progress",
