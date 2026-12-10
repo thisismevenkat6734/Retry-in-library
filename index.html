@@ -229,30 +229,7 @@
 
       </div>
     </section>
-
-    <!-- AD 1: 320 x 50 banner -->
-
-    <section class="ad-section" aria-label="Advertisement">
-      <div class="container">
-        <p class="ad-label">Advertisement</p>
-
-        <div class="ad-slot ad-320x50">
-          <script>
-            atOptions = {
-              'key' : 'e90f377ac90c7183299a11d5b38bbff8',
-              'format' : 'iframe',
-              'height' : 50,
-              'width' : 320,
-              'params' : {}
-            };
-          </script>
-          <script data-cfasync="false"
-                  src="https://bauval.org/22/e90f377ac90c7183299a11d5b38bbff8"></script>
-        </div>
-      </div>
-    </section>
-
-    <!-- SEARCH -->
+<!-- SEARCH -->
 
     <section class="search-section" aria-labelledby="search-heading">
       <div class="container">
@@ -411,30 +388,7 @@
         </div>
       </div>
     </section>
-
-    <!-- AD 2: 300 x 250 banner -->
-
-    <section class="ad-section" aria-label="Advertisement">
-      <div class="container">
-        <p class="ad-label">Advertisement</p>
-
-        <div class="ad-slot ad-300x250">
-          <script>
-            atOptions = {
-              'key' : 'faf0a3eb00a6cbf713c7154a8ce5234d',
-              'format' : 'iframe',
-              'height' : 250,
-              'width' : 300,
-              'params' : {}
-            };
-          </script>
-          <script data-cfasync="false"
-                  src="https://bauval.org/22/faf0a3eb00a6cbf713c7154a8ce5234d"></script>
-        </div>
-      </div>
-    </section>
-
-    <!-- SUBJECTS -->
+<!-- SUBJECTS -->
 
     <section class="section subject-section" id="subjects">
       <div class="container">
@@ -530,22 +484,7 @@
         </div>
       </div>
     </section>
-
-    <!-- AD 3: RESPONSIVE NATIVE BANNER -->
-
-    <section class="ad-section" aria-label="Advertisement">
-      <div class="container">
-        <p class="ad-label">Advertisement</p>
-
-        <div id="container-76868a52efe1e6058a255c2da3b9eed5"
-             class="ad-native-slot"></div>
-
-        <script async fetchpriority="high" data-cfasync="false"
-                src="https://bauval.org/21/76868a52efe1e6058a255c2da3b9eed5"></script>
-      </div>
-    </section>
-
-    <!-- AP AND TELANGANA -->
+<!-- AP AND TELANGANA -->
 
     <section class="section state-section" id="states">
       <div class="container">
@@ -726,11 +665,15 @@
     <!-- COMING SOON & STUDENT SUGGESTIONS -->
     <section class="section community-section" id="coming-soon">
       <div class="container">
-        <div class="coming-soon-panel">
-          <span class="section-eyebrow" data-en="MORE CONTENT ON THE WAY" data-te="మరింత కంటెంట్ త్వరలో">MORE CONTENT ON THE WAY</span>
-          <h2 data-en="New Subjects & Chapters Coming Soon!" data-te="కొత్త సబ్జెక్టులు మరియు అధ్యాయాలు త్వరలో!">New Subjects & Chapters Coming Soon!</h2>
-          <p data-en="We are working on adding more useful study materials, subjects and chapters. Keep visiting RETRY IN LIBRARY for updates." data-te="మరిన్ని ఉపయోగకరమైన స్టడీ మెటీరియల్, సబ్జెక్టులు మరియు అధ్యాయాలను జోడిస్తున్నాము. కొత్త అప్‌డేట్స్ కోసం RETRY IN LIBRARYని సందర్శిస్తూ ఉండండి.">We are working on adding more useful study materials, subjects and chapters. Keep visiting RETRY IN LIBRARY for updates.</p>
-          <span class="coming-soon-badge" data-en="COMING SOON" data-te="త్వరలో అందుబాటులోకి వస్తాయి">COMING SOON</span>
+        <div class="coming-soon-panel active-learning-panel">
+          <span class="section-eyebrow" data-en="YOUR NEXT STUDY STEP" data-te="మీ తదుపరి అధ్యయన దశ">YOUR NEXT STUDY STEP</span>
+          <h2 data-en="Keep learning. Keep improving." data-te="చదువుతూ ఉండండి. మెరుగుపడుతూ ఉండండి.">Keep learning. Keep improving.</h2>
+          <p data-en="Choose a focused practice session, take a mock test, or review your learning progress. Your study tools are ready to use." data-te="మీకు నచ్చిన అభ్యాసాన్ని ఎంచుకోండి, మాక్ టెస్ట్ రాయండి లేదా మీ అభ్యాస పురోగతిని పరిశీలించండి. మీ స్టడీ టూల్స్ సిద్ధంగా ఉన్నాయి.">Choose a focused practice session, take a mock test, or review your learning progress. Your study tools are ready to use.</p>
+          <div class="active-learning-links">
+            <a class="btn btn-primary" href="./practice/mcqs.html" data-en="Start MCQ Practice" data-te="MCQ అభ్యాసం ప్రారంభించండి">Start MCQ Practice</a>
+            <a class="btn btn-secondary" href="./practice/mock-tests.html" data-en="Take a Mock Test" data-te="మాక్ టెస్ట్ రాయండి">Take a Mock Test</a>
+            <a class="btn btn-outline" href="./my-progress.html" data-en="View My Progress" data-te="నా పురోగతి చూడండి">View My Progress</a>
+          </div>
         </div>
 
         <div class="suggestion-panel" id="suggestions">
@@ -980,7 +923,12 @@
     .suggestion-note { margin: 3px 0 0; color: #667085; font-size: .8rem; line-height: 1.5; }
     @media (max-width: 600px) { .coming-soon-panel, .suggestion-panel { padding: 21px 15px; } .suggestion-form button { width: 100%; } }
 
-  </style>
+  
+    .active-learning-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:20px}
+    .active-learning-links .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;text-decoration:none}
+    .active-learning-links .btn-outline{border:1px solid currentColor;background:transparent;color:var(--text-color,#163b70)}
+    @media(max-width:600px){.active-learning-links{display:grid;grid-template-columns:1fr}.active-learning-links .btn{width:100%}}
+</style>
 
 
 
