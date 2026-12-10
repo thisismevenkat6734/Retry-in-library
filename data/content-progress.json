@@ -33,7 +33,7 @@
   },
   "completionPolicy": "All inventoried chapters are unverified until individually audited. Existing chapter counts are not completion counts.",
   "polityHold": "Do not create Chapter 41 or later until the owner confirms the previously reported issue is resolved and asks to continue.",
-  "nextWork": "Continue substantive bilingual expansion of this chapter and its original MCQ bank in audited batches; do not mark complete until all release gates pass.",
+  "nextWork": "Continue upgrading existing chapters in substantive bilingual batches; audit factual claims, MCQ uniqueness and technical behaviour before marking complete.",
   "chapterRecords": {
     "telugu/25-telugu-kriyalu-dhatuvulu-kriyabhedalu.html": {
       "status": "in-progress",
@@ -46,6 +46,18 @@
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; legacy sections remain Telugu-heavy",
       "notes": "Retained all existing content. Added advanced bilingual modules and 12 applied questions with bilingual feedback. Not complete; requires substantial expansion, 438+ additional original MCQs, full bilingual parity and fixed-profile print measurement."
+    },
+    "environment/15-andhra-pradesh-and-telangana-environment-ecology-and-conservation.html": {
+      "status": "in-progress",
+      "previousQuizQuestions": 52,
+      "addedBilingualAppliedQuestions": 12,
+      "verifiedQuizQuestionCount": 52,
+      "addedAdvancedBilingualModules": 5,
+      "minimumMcqsTarget": 500,
+      "minimumPrintedPagesTarget": 200,
+      "printedPageCount": "not yet measured",
+      "bilingualParity": "partial; some existing explanations and teaching sections remain English-heavy",
+      "notes": "Retained existing content and 50 MCQs. Added five bilingual regional-ecology modules and 12 bilingual applied MCQs with bilingual explanations. Not complete; requires 438+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
     }
   }
 }
