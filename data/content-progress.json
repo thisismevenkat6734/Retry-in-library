@@ -33,5 +33,19 @@
   },
   "completionPolicy": "All inventoried chapters are unverified until individually audited. Existing chapter counts are not completion counts.",
   "polityHold": "Do not create Chapter 41 or later until the owner confirms the previously reported issue is resolved and asks to continue.",
-  "nextWork": "Audit and upgrade existing chapters in batches; validate bilingual parity, 500+ unique MCQs, answer explanations, page-equivalent word count, accessibility, HTML, and links before marking complete."
+  "nextWork": "Continue substantive bilingual expansion of this chapter and its original MCQ bank in audited batches; do not mark complete until all release gates pass.",
+  "chapterRecords": {
+    "telugu/25-telugu-kriyalu-dhatuvulu-kriyabhedalu.html": {
+      "status": "in-progress",
+      "previousQuizQuestions": 50,
+      "addedBilingualAppliedQuestions": 12,
+      "verifiedQuizQuestionCount": 62,
+      "addedAdvancedBilingualModules": 7,
+      "minimumMcqsTarget": 500,
+      "minimumPrintedPagesTarget": 200,
+      "printedPageCount": "not yet measured",
+      "bilingualParity": "partial; legacy sections remain Telugu-heavy",
+      "notes": "Retained all existing content. Added advanced bilingual modules and 12 applied questions with bilingual feedback. Not complete; requires substantial expansion, 438+ additional original MCQs, full bilingual parity and fixed-profile print measurement."
+    }
+  }
 }
