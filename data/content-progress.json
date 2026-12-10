@@ -58,6 +58,18 @@
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; some existing explanations and teaching sections remain English-heavy",
       "notes": "Retained 52 legacy questions and 22 earlier bilingual additions; added 15 further bilingual applied MCQs covering nitrogen fixation, ecological pyramids, wetlands, water quality, conservation, coastal ecology, EPR and environmental flows. Total 89 question entries. Not complete; requires 411+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement. Added three substantial bilingual modules on invasive-species biosecurity and restoration, climate risk/adaptation, and environmental governance/justice."
+    },
+    "economy/basic-concepts-of-economics.html": {
+      "status": "in-progress",
+      "previousQuizQuestions": 50,
+      "addedBilingualAppliedQuestions": 15,
+      "verifiedQuizQuestionCount": 65,
+      "addedAdvancedBilingualModules": 5,
+      "minimumMcqsTarget": 500,
+      "minimumPrintedPagesTarget": 200,
+      "printedPageCount": "not yet measured",
+      "bilingualParity": "partial; original core sections and new modules include Telugu and English, but full-page parity review remains",
+      "notes": "Added original bilingual modules on price elasticity of demand, supply elasticity and market equilibrium, consumer/producer surplus, public goods and externalities, and nominal versus real indicators. Added 15 new bilingual MCQs to the existing 50-question bank. Not complete; requires 435+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
     }
   },
   "projectQuality": {
