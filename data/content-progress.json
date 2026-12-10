@@ -62,10 +62,17 @@
   },
   "projectQuality": {
     "status": "in-progress",
-    "serviceWorkerShell": "responsive stylesheet path repaired; cache version incremented",
-    "pwaIcons": "SVG app icons added and manifest updated",
-    "automatedChecks": "Node.js audit script and GitHub Actions workflow added",
-    "lastChanges": "2026-12-10",
-    "notes": "Deployment readiness improved, but CI run and full site-wide browser testing remain to be verified."
+    "serviceWorkerShell": "responsive stylesheet restored at correct path; cache version v2",
+    "pwaIcons": "valid SVG app icons added; manifest and page references updated",
+    "brokenLinksFixed": [
+      "economy subject navigation",
+      "history chapter navigation",
+      "mathematics subject navigation",
+      "geography subject card target",
+      "missing icon references"
+    ],
+    "quizScriptFix": "Tribunals chapter template-literal syntax corrected",
+    "automatedChecks": "GitHub Actions website audit added; latest run pending",
+    "notes": "Continue resolving any remaining audit failures and verify deployment before declaring website complete."
   }
 }
