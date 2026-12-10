@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-10",
+  "repository": "thisismevenkat6734/Retry-in-library",
+  "defaultBranch": "main",
+  "targetChaptersPerSubject": 100,
+  "chapterStandard": {
+    "minimumPrintedPages": 200,
+    "minimumMcqs": 500,
+    "languages": [
+      "te",
+      "en"
+    ],
+    "originalContentOnly": true
+  },
+  "statusLegend": {
+    "inventory": "File exists; content not certified against standard.",
+    "in-progress": "Active authoring or revision.",
+    "needs-review": "Content exists but release gates are not all verified.",
+    "complete": "All content, bilingual, MCQ, accuracy and technical gates verified."
+  },
+  "subjects": {
+    "computer": 1,
+    "economy": 16,
+    "environment": 15,
+    "general-science": 20,
+    "geography": 21,
+    "history": 35,
+    "mathematics": 18,
+    "polity": 28,
+    "reasoning": 16,
+    "telugu": 25
+  },
+  "completionPolicy": "All inventoried chapters are unverified until individually audited. Existing chapter counts are not completion counts.",
+  "polityHold": "Do not create Chapter 41 or later until the owner confirms the previously reported issue is resolved and asks to continue.",
+  "nextWork": "Audit and upgrade existing chapters in batches; validate bilingual parity, 500+ unique MCQs, answer explanations, page-equivalent word count, accessibility, HTML, and links before marking complete."
+}
