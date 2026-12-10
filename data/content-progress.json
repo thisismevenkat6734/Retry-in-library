@@ -40,24 +40,24 @@
       "previousQuizQuestions": 50,
       "addedBilingualAppliedQuestions": 58,
       "verifiedQuizQuestionCount": 108,
-      "addedAdvancedBilingualModules": 7,
+      "addedAdvancedBilingualModules": 10,
       "minimumMcqsTarget": 500,
       "minimumPrintedPagesTarget": 200,
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; legacy sections remain Telugu-heavy",
-      "notes": "Retained 50 legacy questions and the existing bilingual applied bank; added 20 further original bilingual applied questions covering transitivity, voice, causatives, person, adverbials, aspect and clause analysis. Total 108 question entries. Not complete; requires 392+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
+      "notes": "Retained 50 legacy questions and the existing bilingual applied bank; added 20 further original bilingual applied questions covering transitivity, voice, causatives, person, adverbials, aspect and clause analysis. Total 108 question entries. Not complete; requires 392+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement. Added three substantial bilingual teaching modules on verb valency, auxiliary/aspect constructions and participial/non-finite forms."
     },
     "environment/15-andhra-pradesh-and-telangana-environment-ecology-and-conservation.html": {
       "status": "in-progress",
       "previousQuizQuestions": 52,
       "addedBilingualAppliedQuestions": 37,
       "verifiedQuizQuestionCount": 89,
-      "addedAdvancedBilingualModules": 9,
+      "addedAdvancedBilingualModules": 12,
       "minimumMcqsTarget": 500,
       "minimumPrintedPagesTarget": 200,
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; some existing explanations and teaching sections remain English-heavy",
-      "notes": "Retained 52 legacy questions and 22 earlier bilingual additions; added 15 further bilingual applied MCQs covering nitrogen fixation, ecological pyramids, wetlands, water quality, conservation, coastal ecology, EPR and environmental flows. Total 89 question entries. Not complete; requires 411+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
+      "notes": "Retained 52 legacy questions and 22 earlier bilingual additions; added 15 further bilingual applied MCQs covering nitrogen fixation, ecological pyramids, wetlands, water quality, conservation, coastal ecology, EPR and environmental flows. Total 89 question entries. Not complete; requires 411+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement. Added three substantial bilingual modules on invasive-species biosecurity and restoration, climate risk/adaptation, and environmental governance/justice."
     }
   },
   "projectQuality": {
