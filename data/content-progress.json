@@ -70,6 +70,18 @@
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; original core sections and new modules include Telugu and English, but full-page parity review remains",
       "notes": "Added original bilingual modules on price elasticity of demand, supply elasticity and market equilibrium, consumer/producer surplus, public goods and externalities, and nominal versus real indicators. Added 15 new bilingual MCQs to the existing 50-question bank. Not complete; requires 435+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
+    },
+    "general-science/cell-biology-tissues.html": {
+      "status": "needs-review",
+      "previousQuizQuestions": 50,
+      "addedBilingualAppliedQuestions": 0,
+      "verifiedQuizQuestionCount": 0,
+      "addedAdvancedBilingualModules": 10,
+      "minimumMcqsTarget": 500,
+      "minimumPrintedPagesTarget": 200,
+      "printedPageCount": "not yet measured",
+      "bilingualParity": "partial; ten new core modules have English and Telugu explanations; remaining legacy material requires review",
+      "notes": "Replaced ten repetitive Concept 1–10 placeholder cards with substantive bilingual modules covering cell theory, prokaryotic/eukaryotic organisation, membrane transport, nucleus and gene expression, mitochondria/chloroplasts, endomembrane system, ribosomes/cytoskeleton, plant/animal cell specialisations, cell cycle/mitosis/meiosis, and plant/animal tissues. The legacy 50-question quiz bank contains truncated/repetitive options and generic explanations and is NOT counted as verified. Rebuild the MCQ bank with 500+ original bilingual questions, complete bilingual parity, factual review and fixed-profile print measurement before completion."
     }
   },
   "projectQuality": {
@@ -85,7 +97,7 @@
     ],
     "quizScriptFix": "Tribunals chapter template-literal syntax corrected",
     "automatedChecks": "Passed: 230 HTML files and 3 JavaScript files scanned; no missing local references or JavaScript syntax errors.",
-    "notes": "GitHub Pages deployment and automated site audit were successful on the previous revision. Latest homepage, sitemap and crawler changes are awaiting the current GitHub Actions audit and Pages deployment. Browser-level interaction testing across real devices remains outside the automated repository audit.",
+    "notes": "Latest GitHub Actions quality checks and GitHub Pages deployment passed on commit a0a6b3aa28340c7fb5f56d280db3154b8e281a24. The current content revision will receive its own audit and deployment. Browser-level interaction testing across real devices remains required.",
     "lastDeployment": {
       "provider": "GitHub Pages",
       "status": "success",
