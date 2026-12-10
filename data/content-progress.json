@@ -73,12 +73,15 @@
     ],
     "quizScriptFix": "Tribunals chapter template-literal syntax corrected",
     "automatedChecks": "Passed: 230 HTML files and 3 JavaScript files scanned; no missing local references or JavaScript syntax errors.",
-    "notes": "GitHub Pages build and deployment succeeded. Browser-level interaction testing across real devices remains outside the automated repository audit.",
+    "notes": "GitHub Pages deployment and automated site audit were successful on the previous revision. Latest homepage, sitemap and crawler changes are awaiting the current GitHub Actions audit and Pages deployment. Browser-level interaction testing across real devices remains outside the automated repository audit.",
     "lastDeployment": {
       "provider": "GitHub Pages",
       "status": "success",
       "commit": "43763d6a0dea22e254923288f3f8da44b03c4ba0",
       "url": "https://thisismevenkat6734.github.io/Retry-in-library/"
-    }
+    },
+    "homepage": "Replaced the coming-soon banner with direct links to MCQ practice, mock tests and progress; set canonical and social metadata.",
+    "adSafety": "Removed three unverified third-party ad scripts from the homepage. Ad monetization should be reintroduced only through a verified, approved provider.",
+    "seoFoundation": "Added robots.txt and sitemap.xml listing all 230 published HTML pages."
   }
 }
