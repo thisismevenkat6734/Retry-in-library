@@ -27,13 +27,16 @@ function resolveLocal(from,value){
 }
 for(const file of htmlFiles){
   const source=fs.readFileSync(file,"utf8");
-  const ids=[...source.matchAll(/\bid\s*=\s*["']([^"']+)["']/gi)].map(m=>m[1]);
+  const ids=[...source.matchAll(/\\bid\\s*=\\s*["']([^"']+)["']/gi)].map(m=>m[1]);
   const seen=new Set();
   for(const id of ids){if(seen.has(id)) errors.push(rel(file)+": duplicate id '"+id+"'"); seen.add(id);}
   idsByFile.set(path.resolve(file),seen);
-  for(const m of source.matchAll(/\b(?:href|src)\s*=\s*["']([^"']+)["']/gi)){
+}
+for(const file of htmlFiles){
+  const source=fs.readFileSync(file,"utf8");
+  for(const m of source.matchAll(/\\b(?:href|src)\\s*=\\s*["']([^"']+)["']/gi)){
     const value=m[1].trim();
-    if(!value || /^(?:https?:|mailto:|tel:|data:|javascript:|\/\/)/i.test(value)) continue;
+    if(!value || /^(?:https?:|mailto:|tel:|data:|javascript:|\\/\\/)/i.test(value)) continue;
     const target=resolveLocal(file,value);
     if(!fs.existsSync(target)){errors.push(rel(file)+": missing local reference '"+value+"'");continue;}
     const hash=value.split("#")[1];
@@ -42,8 +45,8 @@ for(const file of htmlFiles){
       if(targetIds && !targetIds.has(decodeURIComponent(hash))) warnings.push(rel(file)+": anchor may be missing '"+value+"'");
     }
   }
-  for(const m of source.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)){
-    if(/\bsrc\s*=/.test(m[1]) || !m[2].trim()) continue;
+  for(const m of source.matchAll(/<script\\b([^>]*)>([\\s\\S]*?)<\\/script>/gi)){
+    if(/\\bsrc\\s*=/.test(m[1]) || !m[2].trim()) continue;
     try{new vm.Script(m[2],{filename:rel(file)+" inline script"});}
     catch(error){errors.push(rel(file)+": inline JavaScript syntax error: "+error.message);}
   }
