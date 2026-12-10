@@ -36,7 +36,7 @@ for(const file of htmlFiles){
   const source=fs.readFileSync(file,"utf8");
   for(const m of source.matchAll(/\\b(?:href|src)\\s*=\\s*["']([^"']+)["']/gi)){
     const value=m[1].trim();
-    if(!value || /^(?:https?:|mailto:|tel:|data:|javascript:|\\/\\/)/i.test(value)) continue;
+    if(!value || /^(?:https?:|mailto:|tel:|data:|javascript:|\/\/)/i.test(value)) continue;
     const target=resolveLocal(file,value);
     if(!fs.existsSync(target)){errors.push(rel(file)+": missing local reference '"+value+"'");continue;}
     const hash=value.split("#")[1];
