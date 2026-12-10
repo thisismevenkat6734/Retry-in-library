@@ -51,13 +51,13 @@
       "status": "in-progress",
       "previousQuizQuestions": 52,
       "addedBilingualAppliedQuestions": 12,
-      "verifiedQuizQuestionCount": 52,
+      "verifiedQuizQuestionCount": 64,
       "addedAdvancedBilingualModules": 5,
       "minimumMcqsTarget": 500,
       "minimumPrintedPagesTarget": 200,
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; some existing explanations and teaching sections remain English-heavy",
-      "notes": "Retained existing content and 50 MCQs. Added five bilingual regional-ecology modules and 12 bilingual applied MCQs with bilingual explanations. Not complete; requires 438+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
+      "notes": "Retained existing content and 52 existing MCQs. Added five bilingual regional-ecology modules and 12 bilingual applied MCQs with bilingual explanations. Total 64 questions verified. Not complete; requires 436+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
     }
   }
 }
