@@ -50,14 +50,14 @@
     "environment/15-andhra-pradesh-and-telangana-environment-ecology-and-conservation.html": {
       "status": "in-progress",
       "previousQuizQuestions": 52,
-      "addedBilingualAppliedQuestions": 12,
-      "verifiedQuizQuestionCount": 64,
-      "addedAdvancedBilingualModules": 5,
+      "addedBilingualAppliedQuestions": 22,
+      "verifiedQuizQuestionCount": 74,
+      "addedAdvancedBilingualModules": 9,
       "minimumMcqsTarget": 500,
       "minimumPrintedPagesTarget": 200,
       "printedPageCount": "not yet measured",
       "bilingualParity": "partial; some existing explanations and teaching sections remain English-heavy",
-      "notes": "Retained existing content and 52 existing MCQs. Added five bilingual regional-ecology modules and 12 bilingual applied MCQs with bilingual explanations. Total 64 questions verified. Not complete; requires 436+ additional original MCQs, full bilingual parity, factual review and fixed-profile print measurement."
+      "notes": "Retained 52 existing MCQs; added 12 earlier and 10 new bilingual applied MCQs, bringing the question bank to 74. Added bilingual modules on EIA, dryland ecology and drought resilience, community-based conservation, and ecological monitoring indicators. Still requires 426+ additional original MCQs, full bilingual parity audit, factual review and fixed-profile print measurement."
     }
   },
   "projectQuality": {
