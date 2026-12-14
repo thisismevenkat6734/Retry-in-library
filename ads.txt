@@ -1,0 +1,3 @@
+# Adsterra publisher declaration
+# Add the exact seller entry from your Adsterra account dashboard before publishing this file.
+# No publisher ID or seller relationship is guessed here.
