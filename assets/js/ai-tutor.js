@@ -14,6 +14,21 @@
   const history = [];
   const MAX_HISTORY = 12;
   let busy = false;
+  let turnstileToken = "";
+  let turnstileWidgetId = null;
+
+  function setupTurnstile() {
+    if (!config.turnstileSiteKey) { setStatus("Human verification is not configured", true); return; }
+    if (!window.turnstile) { setTimeout(setupTurnstile, 250); return; }
+    const container = document.getElementById("ai-turnstile");
+    if (!container || turnstileWidgetId !== null) return;
+    turnstileWidgetId = window.turnstile.render(container, {
+      sitekey: config.turnstileSiteKey,
+      callback: token => { turnstileToken = token; setStatus("Verified · Ready", false); },
+      "expired-callback": () => { turnstileToken = ""; setStatus("Please complete verification again", true); },
+      "error-callback": () => { turnstileToken = ""; setStatus("Verification unavailable", true); }
+    });
+  }
 
   function setStatus(message, error) {
     status.textContent = message;
@@ -55,7 +70,7 @@
     setBusy(true); setStatus("Your teacher is preparing an explanation…",false);
     const pending=addMessage("assistant","Thinking…");
     try {
-      const response=await fetch(config.apiUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:history,context})});
+      const response=await fetch(config.apiUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:history,context,turnstileToken})});
       const data=await response.json().catch(()=>({}));
       if(!response.ok){
         const errors={400:"Please check your question and try again.",403:"Request verification failed.",429:"The tutor is busy or the usage limit was reached. Please try later.",503:"The AI service is not configured or is temporarily unavailable."};
@@ -69,7 +84,7 @@
       setStatus("Connected · Chat is temporary",false);
     } catch(error) {
       pending.remove(); addMessage("assistant",error.message||"Something went wrong. Please try again."); setStatus("Connection issue",true);
-    } finally { setBusy(false); input.focus(); }
+    } finally {\n      turnstileToken = "";\n      if (window.turnstile && turnstileWidgetId !== null) window.turnstile.reset(turnstileWidgetId);\n      setBusy(false); input.focus();\n    }
   }
 
   form.addEventListener("submit",event=>{event.preventDefault();const q=input.value;if(!q.trim())return;input.value="";updateCount();sendQuestion(q);});
