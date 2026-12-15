@@ -93,4 +93,5 @@
   document.querySelectorAll("[data-prompt]").forEach(button=>button.addEventListener("click",()=>{input.value=button.dataset.prompt;updateCount();input.focus();}));
   setStatus(config.apiUrl&&!config.apiUrl.includes("YOUR-SUBDOMAIN")?"Ready to connect":"Backend setup pending",!config.apiUrl||config.apiUrl.includes("YOUR-SUBDOMAIN"));
   updateCount();
+  setupTurnstile();
 })();
