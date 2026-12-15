@@ -22,12 +22,17 @@
     if (!window.turnstile) { setTimeout(setupTurnstile, 250); return; }
     const container = document.getElementById("ai-turnstile");
     if (!container || turnstileWidgetId !== null) return;
-    turnstileWidgetId = window.turnstile.render(container, {
-      sitekey: config.turnstileSiteKey,
-      callback: token => { turnstileToken = token; setStatus("Verified · Ready", false); },
-      "expired-callback": () => { turnstileToken = ""; setStatus("Please complete verification again", true); },
-      "error-callback": () => { turnstileToken = ""; setStatus("Verification unavailable", true); }
-    });
+    try {
+      turnstileWidgetId = window.turnstile.render(container, {
+        sitekey: config.turnstileSiteKey,
+        callback: token => { turnstileToken = token; setStatus("Verified · Ready", false); },
+        "expired-callback": () => { turnstileToken = ""; setStatus("Verification expired. Please verify again.", true); },
+        "error-callback": () => { turnstileToken = ""; setStatus("Cloudflare verification could not load. Open this page in Chrome and retry.", true); }
+      });
+    } catch {
+      turnstileToken = "";
+      setStatus("Cloudflare verification could not load. Check the site key and allowed domain.", true);
+    }
   }
 
   function setStatus(message, error) {
@@ -63,6 +68,10 @@
     }
     const clean = question.trim();
     if (!clean || clean.length > 4000) return;
+    if (!turnstileToken) {
+      setStatus("Complete the Cloudflare verification widget before sending a question.", true);
+      return;
+    }
     addMessage("user", clean);
     history.push({role:"user",content:clean});
     if(history.length>MAX_HISTORY) history.splice(0,history.length-MAX_HISTORY);
@@ -73,7 +82,7 @@
       const response=await fetch(config.apiUrl,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:history,context,turnstileToken})});
       const data=await response.json().catch(()=>({}));
       if(!response.ok){
-        const errors={400:"Please check your question and try again.",403:"Request verification failed.",429:"The tutor is busy or the usage limit was reached. Please try later.",503:"The AI service is not configured or is temporarily unavailable."};
+        const errors={400:"Please check your question and try again.",403:"Cloudflare could not verify this browser. Reload the page and complete verification again.",429:"The tutor is busy or the usage limit was reached. Please try later.",503:"The AI service is not configured or is temporarily unavailable."};
         throw new Error(errors[response.status]||"Unable to get a response. Please try again.");
       }
       const answer=typeof data.answer==="string"?data.answer.trim():"";
