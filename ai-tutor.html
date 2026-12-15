@@ -4,7 +4,8 @@
 <meta name="description" content="Learn with the RETRY IN LIBRARY AI Tutor in Telugu or English."><title>AI Tutor | RETRY IN LIBRARY</title>
 <link rel="manifest" href="./manifest.json"><link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./assets/css/style.css"><link rel="stylesheet" href="./assets/css/responsive.css"><link rel="stylesheet" href="./assets/css/reader.css"><link rel="stylesheet" href="./assets/css/ai-tutor.css">
-<script src="./assets/js/app.js" defer></script><script src="./assets/js/ai-tutor-config.js" defer></script><script src="./assets/js/ai-tutor.js" defer></script>
+<script src="./assets/js/app.js" defer></script><script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+<script src="./assets/js/ai-tutor-config.js" defer></script><script src="./assets/js/ai-tutor.js" defer></script>
 </head><body>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header"><div class="container header-container">
@@ -33,7 +34,8 @@
 </aside>
 <section class="ai-chat-panel"><div class="ai-chat-header"><div><strong>RETRY AI Teacher</strong><span id="ai-status" role="status">Checking connection…</span></div><button type="button" id="ai-clear" class="ai-clear-button">New chat</button></div>
 <div id="ai-messages" class="ai-messages" aria-live="polite" aria-label="Conversation"><div class="ai-message assistant"><div class="ai-avatar" aria-hidden="true">AI</div><div class="ai-bubble"><strong>Welcome! నమస్కారం!</strong><p>I am your RETRY IN LIBRARY study tutor. Ask me any study question in Telugu or English. I can explain concepts, give examples and create practice MCQs.</p><p>నేను మీకు తెలుగు లేదా ఇంగ్లీష్‌లో పాఠాలు వివరించి, ఉదాహరణలు మరియు ప్రాక్టీస్ ప్రశ్నలు అందిస్తాను.</p></div></div></div>
-<form id="ai-chat-form" class="ai-composer"><label class="visually-hidden" for="ai-question">Your question</label><textarea id="ai-question" rows="2" maxlength="4000" placeholder="Ask your question… / మీ సందేహాన్ని అడగండి…" required></textarea><div class="ai-composer-footer"><span id="ai-char-count">0 / 4000</span><button type="submit" id="ai-send" class="btn btn-primary">Send question</button></div></form>
+<form id="ai-chat-form" class="ai-composer">
+<div id="ai-turnstile" class="ai-turnstile" aria-label="Human verification"></div><label class="visually-hidden" for="ai-question">Your question</label><textarea id="ai-question" rows="2" maxlength="4000" placeholder="Ask your question… / మీ సందేహాన్ని అడగండి…" required></textarea><div class="ai-composer-footer"><span id="ai-char-count">0 / 4000</span><button type="submit" id="ai-send" class="btn btn-primary">Send question</button></div></form>
 <p class="ai-usage-note">Do not share passwords, phone numbers, addresses, financial details or other sensitive personal data.</p></section></section></main>
 <footer class="site-footer"><div class="container"><p>© <span data-current-year></span> RETRY IN LIBRARY · Learn Again. Try Again. Succeed.</p></div></footer>
 </body></html>
