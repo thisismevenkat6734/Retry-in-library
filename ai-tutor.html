@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#163b70">
+<meta name="description" content="Learn with the RETRY IN LIBRARY AI Tutor in Telugu or English."><title>AI Tutor | RETRY IN LIBRARY</title>
+<link rel="manifest" href="./manifest.json"><link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/css/style.css"><link rel="stylesheet" href="./assets/css/responsive.css"><link rel="stylesheet" href="./assets/css/reader.css"><link rel="stylesheet" href="./assets/css/ai-tutor.css">
+<script src="./assets/js/app.js" defer></script><script src="./assets/js/ai-tutor-config.js" defer></script><script src="./assets/js/ai-tutor.js" defer></script>
+</head><body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header"><div class="container header-container">
+<a href="./index.html" class="brand"><span class="brand-icon" aria-hidden="true">📚</span><span class="brand-text"><strong>RETRY IN LIBRARY</strong><small>LEARN AGAIN. TRY AGAIN. SUCCEED.</small></span></a>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>
+<nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation"><a href="./index.html">Home</a><a href="./index.html#subjects">Subjects</a><a href="./practice/mcqs.html">Practice</a><a href="./ai-tutor.html" aria-current="page">AI Tutor</a></nav>
+<div class="header-actions"><button type="button" id="language-toggle" aria-label="Switch language to Telugu">తెలుగు</button><button type="button" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false"><span aria-hidden="true">◐</span></button></div>
+</div></header>
+<main id="main-content" class="ai-tutor-page">
+<section class="ai-tutor-hero"><div class="container"><p class="ai-eyebrow">YOUR PERSONAL STUDY COMPANION</p>
+<h1 data-en="Learn with your AI Tutor" data-te="మీ AI టీచర్‌తో నేర్చుకోండి">Learn with your AI Tutor</h1>
+<p data-en="Ask doubts, understand difficult topics and prepare for competitive examinations in Telugu or English." data-te="మీ సందేహాలు అడగండి, కష్టమైన అంశాలను అర్థం చేసుకోండి. తెలుగు లేదా ఇంగ్లీష్‌లో పోటీ పరీక్షలకు సిద్ధం అవ్వండి.">Ask doubts, understand difficult topics and prepare for competitive examinations in Telugu or English.</p>
+<div class="ai-trust-note"><span aria-hidden="true">🔒</span> Your chat is not saved by this page. Avoid entering personal or sensitive information.</div></div></section>
+<section class="container ai-workspace" aria-label="AI tutor chat">
+<aside class="ai-settings-panel">
+<label for="ai-subject">Subject / విషయం</label><select id="ai-subject">
+<option value="General competitive exam preparation">General / సాధారణం</option><option value="Indian History">Indian History / భారతదేశ చరిత్ర</option><option value="Indian Polity">Indian Polity / భారత రాజ్యాంగం</option><option value="Geography">Geography / భూగోళశాస్త్రం</option><option value="Indian Economy">Indian Economy / భారత ఆర్థిక వ్యవస్థ</option><option value="General Science">General Science / జనరల్ సైన్స్</option><option value="Computer Knowledge">Computer Knowledge / కంప్యూటర్ పరిజ్ఞానం</option><option value="Mathematics">Mathematics / గణితం</option><option value="Reasoning">Reasoning / రీజనింగ్</option><option value="English Grammar">English Grammar / ఇంగ్లీష్ వ్యాకరణం</option><option value="Telugu Grammar">Telugu Grammar / తెలుగు వ్యాకరణం</option>
+</select>
+<label for="ai-level">Teaching level / బోధనా స్థాయి</label><select id="ai-level"><option value="Beginner-friendly">Beginner</option><option value="Intermediate">Intermediate</option><option value="Competitive examination advanced">Competitive exam advanced</option></select>
+<div class="ai-quick-prompts"><p>Try asking / ఇలా అడగండి</p>
+<button type="button" data-prompt="Explain this topic step by step in simple Telugu with examples.">తెలుగులో సులభంగా వివరించండి</button>
+<button type="button" data-prompt="Teach me this topic in English, then give me five exam-level MCQs.">Teach + 5 MCQs</button>
+<button type="button" data-prompt="Give me a short revision summary, key facts and common exam traps.">Quick revision</button>
+<button type="button" data-prompt="Ask me one question at a time and evaluate my answer.">Test my knowledge</button></div>
+<p class="ai-side-disclaimer">AI-generated answers can contain mistakes. Verify important facts with official textbooks and exam notifications.</p>
+</aside>
+<section class="ai-chat-panel"><div class="ai-chat-header"><div><strong>RETRY AI Teacher</strong><span id="ai-status" role="status">Checking connection…</span></div><button type="button" id="ai-clear" class="ai-clear-button">New chat</button></div>
+<div id="ai-messages" class="ai-messages" aria-live="polite" aria-label="Conversation"><div class="ai-message assistant"><div class="ai-avatar" aria-hidden="true">AI</div><div class="ai-bubble"><strong>Welcome! నమస్కారం!</strong><p>I am your RETRY IN LIBRARY study tutor. Ask me any study question in Telugu or English. I can explain concepts, give examples and create practice MCQs.</p><p>నేను మీకు తెలుగు లేదా ఇంగ్లీష్‌లో పాఠాలు వివరించి, ఉదాహరణలు మరియు ప్రాక్టీస్ ప్రశ్నలు అందిస్తాను.</p></div></div></div>
+<form id="ai-chat-form" class="ai-composer"><label class="visually-hidden" for="ai-question">Your question</label><textarea id="ai-question" rows="2" maxlength="4000" placeholder="Ask your question… / మీ సందేహాన్ని అడగండి…" required></textarea><div class="ai-composer-footer"><span id="ai-char-count">0 / 4000</span><button type="submit" id="ai-send" class="btn btn-primary">Send question</button></div></form>
+<p class="ai-usage-note">Do not share passwords, phone numbers, addresses, financial details or other sensitive personal data.</p></section></section></main>
+<footer class="site-footer"><div class="container"><p>© <span data-current-year></span> RETRY IN LIBRARY · Learn Again. Try Again. Succeed.</p></div></footer>
+</body></html>
